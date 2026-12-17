@@ -13,14 +13,11 @@ Types of Computer Networks:
 
 * WAN (Wide Area Network): Spans a country, continent, or the whole globe by linking multiple LANs and MANs over long distances using telecom or satellite links. Examples include the Internet, a bank's nationwide branch network, and multinational corporate networks.
 
+
 Network Topologies:
 A network topology is the physical or logical layout of how devices and cables are arranged and connected in a computer network.
 Common Network Topologies
-* Bus Topology: All devices connect to a single central cable (the bus) with terminators at both ends. It is simple and cheap for small networks, such as older legacy LANs or simple diagnostic setups, though a break in the main cable can disrupt the segment.
-* Star Topology: Every device connects individually to a central hub or switch. It is easy to troubleshoot and isolate faults on a single cable, such as a standard home router or office switch network, though failure of the central device affects connected nodes.
-* Ring Topology: Devices connect in a closed loop where data travels around the ring in one or both directions. It provides orderly access and equal turns, such as legacy Token Ring or certain fiber ring architectures, though a single break can affect traffic unless dual-ring redundancy is used.
-* Mesh Topology: Devices connect to many or all other devices through multiple paths. Full or partial mesh provides high fault tolerance and reliability, such as core ISP backbones or wireless mesh networks, though wiring and setup cost rise with more links.
-* Tree (Hierarchical) Topology: Combines star networks connected to a central bus or backbone in a parent-child hierarchy. It scales well for structured organizations, such as a school or enterprise campus network with core, distribution, and access switches.
+
 
 
 
@@ -29,16 +26,16 @@ Common Network Topologies
 Cloud Computing Models
 Cloud computing is the on-demand delivery of computing resources-such as servers, storage, databases, networking, and software-over the Internet with pay-as-you-go pricing instead of buying and maintaining physical hardware locally.
 Main Service Models
-* IaaS (Infrastructure as a Service): Provides virtualized computing resources like virtual machines, storage, and networks over the Internet while you manage operating systems and apps. Examples include renting cloud virtual servers or block storage buckets to host custom software.
-* PaaS (Platform as a Service): Provides a managed environment-runtime, database tools, and deployment frameworks-so developers can build and run applications without managing underlying servers. Examples include managed app hosting platforms or cloud database services.
-* SaaS (Software as a Service): Delivers complete, ready-to-use applications over a web browser or app with updates and maintenance handled by the provider. Examples include webmail, cloud document editors, and customer relationship management (CRM) tools.
 
 
 
 
 
 
-
 
-
+
+
+
+
+
 
